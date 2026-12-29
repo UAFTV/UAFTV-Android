@@ -2,7 +2,7 @@
 
 ## Download
 
-### [Download UAFTV.apk (version 4.0.28)](https://github.com/UAFTV/UAFTV-Android/raw/main/UAFTV.apk)
+### [Download UAFTV.apk (version 4.0.29)](https://github.com/UAFTV/UAFTV-Android/raw/main/UAFTV.apk)
 
 Direct link (type it into Downloader or a browser):
 
@@ -10,9 +10,9 @@ Direct link (type it into Downloader or a browser):
 https://github.com/UAFTV/UAFTV-Android/raw/main/UAFTV.apk
 ```
 
-- Version: 4.0.28 (build 428)
-- Needs Android 5.0 or newer
-- SHA-256: `abd8c220cc57ec63002b06f478c130f33c727fc47e53d5ddaa3b6e159bdd39e5`
+- Version: 4.0.29 (build 429)
+- Needs Android 9 or newer (runs on Android 9 to 17)
+- SHA-256: `51553ef79f3f00a2f530b58f46e492cb2235064ad109927c795574b70967fa6e`
 
 ## Install on a Fire TV / Fire Stick
 
